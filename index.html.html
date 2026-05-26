@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Afzar Muhammed | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background: #f4f6f8;
+            color: #222;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: #111827;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        header h1 {
+            font-size: 24px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+        
+        nav a:hover {
+            color: #38bdf8;
+        }
+        
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 8%;
+            background: linear-gradient(to right, #e0f2fe, #f8fafc);
+        }
+        
+        .hero-text {
+            max-width: 600px;
+        }
+        
+        .hero-text h2 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            color: #111827;
+        }
+        
+        .hero-text h2 span {
+            color: #0284c7;
+        }
+        
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: #444;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        
+        .btn:hover {
+            background: #0369a1;
+        }
+        
+        .profile-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .profile-card img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 5px solid #0284c7;
+        }
+        
+        .profile-card h3 {
+            color: #111827;
+            margin-bottom: 8px;
+        }
+        
+        .profile-card p {
+            color: #555;
+        }
+        
+        section {
+            padding: 70px 8%;
+        }
+        
+        section h2 {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 40px;
+            color: #111827;
+        }
+        
+        .about,
+        .contact {
+            background: white;
+            border-radius: 16px;
+            padding: 35px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .about p {
+            font-size: 18px;
+            color: #444;
+        }
+        
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 14px;
+            font-weight: bold;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        
+        .project-card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .project-card h3 {
+            color: #0284c7;
+            margin-bottom: 10px;
+        }
+        
+        .project-card p {
+            color: #444;
+        }
+        
+        .contact p {
+            margin-bottom: 12px;
+            font-size: 17px;
+        }
+        
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav a {
+                margin: 0 8px;
+            }
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 40px;
+            }
+            .hero-text h2 {
+                font-size: 36px;
+            }
+            .profile-card img {
+                width: 180px;
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Afzar Muhammed</h1>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Hello, I'm <span>Afzar</span></h2>
+
+            <p>
+                I am a Software Developer interested in Python, Django, REST APIs, AWS, Terraform, Jenkins, Docker, and DevOps.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <div class="profile-card">
+            <img src="https://afzar-447184491151-786-2026-bucket.s3.us-east-1.amazonaws.com/pic.png" alt="Afzar Photo">
+
+            <h3>Software Developer</h3>
+            <p>Python | Django | AWS | DevOps</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <div class="about">
+            <p>
+                I am a Computer Science graduate and aspiring backend developer. I enjoy building web applications and learning technologies like Python, Django, REST APIs, databases, AWS, Terraform, Jenkins, Docker, and DevOps tools.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Django</div>
+            <div class="skill">REST API</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">AWS</div>
+            <div class="skill">Terraform</div>
+            <div class="skill">Jenkins</div>
+            <div class="skill">Docker</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="projects">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal portfolio website created using HTML and CSS to showcase my skills and projects.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Django Expense Tracker</h3>
+                <p>
+                    A web application for tracking income and expenses using Django, authentication, CRUD operations, and database models.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>AWS S3 Static Website</h3>
+                <p>
+                    A static website hosted on AWS S3 using Terraform for infrastructure automation.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <div class="contact">
+            <p><strong>Email:</strong> afzarmuhammed343@gmail.com</p>
+            <p><strong>Location:</strong> Dubai, UAE / Kerala, India</p>
+            <p><strong>GitHub:</strong> github.com/sanjuafzar</p>
+            <p><strong>LinkedIn:</strong> linkedin.com/in/your-profile</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Afzar Muhammed. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
